@@ -499,7 +499,7 @@ function playerDie() {
   } else {
     setTimeout(() => {
       if (!gameOver) {
-        player = new Tank(14 * TILE, ROWS * TILE - TILE * 2 - 4, DIR.UP, true);
+        player = new Tank(2 * TILE, (ROWS - 3) * TILE, DIR.UP, true);
       }
     }, 1500);
   }
@@ -802,7 +802,7 @@ function startGame() {
   explosions = [];
   enemies = [];
   buildMap();
-  player = new Tank(14 * TILE, ROWS * TILE - TILE * 2 - 4, DIR.UP, true);
+  player = new Tank(2 * TILE, (ROWS - 3) * TILE, DIR.UP, true);
   updateUI();
 }
 
